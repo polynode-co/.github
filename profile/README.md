@@ -1,4 +1,7 @@
-# Polynode
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner.svg" width="100%" alt="polynode. Open-source, agent-native software. Self-host it for free or let us host it.">
+</picture>
 
 We build AI-native software that your AI agent can run, and we're making it open source: run it yourself for free, or let us host it for you.
 
@@ -6,8 +9,8 @@ We build AI-native software that your AI agent can run, and we're making it open
 
 | | |
 |---|---|
-| **[Meerko](https://meerko.ai)** | The open-source GTM agent. Your agent finds leads, finds and verifies their emails, sends sequences from your own Gmail and catches every reply, over MCP, a CLI or the dashboard. AGPL-3.0, self-hosted or on Meerko Cloud. *Source code opening soon.* |
-| **[Antwork](https://antwork.io)** | An AI social media manager inside ChatGPT and Claude. Drafts start from each account's recent posts, you approve each one, and they publish to 8 platforms. |
+| **[Meerko](https://meerko.ai)** | The open-source GTM agent. Your agent finds leads, finds and verifies their emails, sends sequences from your own Gmail or Outlook and drafts an answer to every reply, over MCP, a CLI or the dashboard. AGPL-3.0, self-hosted or on Meerko Cloud. **Source:** [`polynode-co/meerko`](https://github.com/polynode-co/meerko) |
+| **[Antwork](https://antwork.io)** | The social media manager your AI runs, from ChatGPT, Claude or any MCP agent. Drafts start from each account's recent posts, you approve each one, and they publish to 14 networks. **Agent skills:** [`polynode-co/antwork-skills`](https://github.com/polynode-co/antwork-skills). *Source code opening soon.* |
 
 ## How we build
 
